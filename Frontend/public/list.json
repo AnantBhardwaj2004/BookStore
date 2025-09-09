@@ -1,0 +1,82 @@
+[
+    {
+        "id": 1,
+        "name": "Story Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 0,
+        "category": "Free",
+        "image": "./cardImage.jpg"
+    },
+    {
+        "id": 2,
+        "name": "Science Journal",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 120,
+        "category": "Education",
+        "image": "./cardImage.jpg"
+    },
+    {
+        "id": 3,
+        "name": "Comic Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 0,
+        "category": "Free",
+        "image": "./cardImage.jpg"
+    },
+    {
+        "id": 4,
+        "name": "Cookbook",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 150,
+        "category": "Lifestyle",
+        "image": "./cardImage.jpg"
+    },
+    {
+        "id": 5,
+        "name": "Travel Guide",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 200,
+        "category": "Travel",
+        "image": "./cardImage.jpg"
+    },
+    {
+        "id": 6,
+        "name": "History Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 0,
+        "category": "Free",
+        "image": "./cardImage.jpg"
+    },
+    {
+        "id": 7,
+        "name": "Math Workbook",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 110,
+        "category": "Education",
+        "image": "./cardImage.jpg"
+    },
+    {
+        "id": 8,
+        "name": "Art Magazine",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 0,
+        "category": "Free",
+        "image": "./cardImage.jpg"
+    },
+    {
+        "id": 9,
+        "name": "Programming Book",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 250,
+        "category": "Technology",
+        "image": "./cardImage.jpg"
+    },
+    {
+        "id": 10,
+        "name": "Health & Fitness",
+        "title": "Lorem, ipsum dolor sit amet consectetur adipisicing elit.",
+        "price": 175,
+        "category": "Lifestyle",
+        "image": "./cardImage.jpg"
+    }
+]
